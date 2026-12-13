@@ -7,7 +7,7 @@ public class Hanoi{
             return;
         }
         hanoi(n-1, from, via, to );
-        System.out.println("disk" + n + ": " + from + "->" + to);
+        System.out.println("disk " + n + ": " + from + " -> " + to);
         moves++;
         hanoi(n-1, via, to, from);
     }
@@ -15,7 +15,7 @@ public class Hanoi{
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         sc.close();
-        hanoi(n, 'A', 'B', 'C');
+        hanoi(n, 'A', 'C', 'B');
         System.out.println(moves);
     }
 }

@@ -15,5 +15,3 @@ public class Binary{
         generate("", n);
     }
 }
-    }
-}
