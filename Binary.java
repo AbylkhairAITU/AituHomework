@@ -1,6 +1,8 @@
 import java.util.Scanner;
 public class Binary{
+    static int calls = 0;
     public static void generate(String s, int n){
+        calls++;
         if (s.length() == n) {
             System.out.print(s + " ");
             return;
@@ -13,5 +15,7 @@ public class Binary{
         int n = sc.nextInt();
         sc.close();
         generate("", n);
+        System.out.println();
+        System.out.println("calls: " + calls);
     }
 }
